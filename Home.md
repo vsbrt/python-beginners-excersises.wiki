@@ -2,6 +2,7 @@ Welcome to the python-beginners-excersises wiki!
 
 46 Simple Python Exercises constructed (but in many cases only found and collected) by Torbjörn Lager (torbjorn.lager@ling.gu.se). Most of them involve characters, words and phrases, rather than numbers, and are therefore suitable for students interested in language rather than math.
 
+Follow@[Linkedin](https://se.linkedin.com/in/vedantam-sai-bhargav-ravi-teja)
 
 list of programs:
 
