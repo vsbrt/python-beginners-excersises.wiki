@@ -1,0 +1,14 @@
+Welcome to the python-beginners-excersises wiki!
+
+46 Simple Python Exercises constructed (but in many cases only found and collected) by Torbjörn Lager (torbjorn.lager@ling.gu.se). Most of them involve characters, words and phrases, rather than numbers, and are therefore suitable for students interested in language rather than math.
+
+
+list of programs:
+
+[1.Define a function max() that takes two numbers as arguments and returns the largest of them. Use the if-then-else construct available in Python. (It is true that Python has the max() function built in, but writing it yourself is nevertheless a good exercise.)](https://github.com/vsbrt/python-beginners-excersises/blob/master/solutions/1.max.py)
+
+[2.Define a function max_of_three() that takes three numbers as arguments and returns the largest of them.](https://github.com/vsbrt/python-beginners-excersises/blob/master/solutions/2.max_three.py)
+
+[3.Define a function that computes the length of a given list or string. (It is true that Python has the len() function built in, but writing it yourself is nevertheless a good exercise.)](https://github.com/vsbrt/python-beginners-excersises/blob/master/solutions/3.len.py)
+
+[4.Write a function that takes a character (i.e. a string of length 1) and returns True if it is a vowel, False otherwise.](https://github.com/vsbrt/python-beginners-excersises/blob/master/solutions/4.vovel.py)
