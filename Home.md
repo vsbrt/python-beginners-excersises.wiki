@@ -16,4 +16,10 @@ list of programs:
 
 [5.Write a function translate() that will translate a text into "rövarspråket" (Swedish for "robber's language"). That is, double every consonant and place an occurrence of "o" in between. For example, translate("this is fun") should return the string "tothohisos isos fofunon".](https://github.com/vsbrt/python-beginners-excersises/blob/master/solutions/5.translate.py)
 
-6.Define a function sum() and a function multiply() that sums and multiplies (respectively) all the numbers in a list of numbers. For example, sum([1, 2, 3, 4]) should return 10, and multiply([1, 2, 3, 4]) should return 24.
+[6.Define a function sum() and a function multiply() that sums and multiplies (respectively) all the numbers in a list of numbers. For example, sum([1, 2, 3, 4]) should return 10, and multiply([1, 2, 3, 4]) should return 24.](https://github.com/vsbrt/python-beginners-excersises/blob/master/solutions/6.sum_pro.py)
+
+[7.Define a function reverse() that computes the reversal of a string. For example, reverse("I am testing") should return the string "gnitset ma I".
+](https://github.com/vsbrt/python-beginners-excersises/blob/master/solutions/7.reverse.py)
+
+[8.Define a function is_palindrome() that recognizes palindromes (i.e. words that look the same written backwards). For example, is_palindrome("radar") should return True.
+](https://github.com/vsbrt/python-beginners-excersises/blob/master/solutions/8.palindrome.py)
